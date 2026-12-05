@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Savora backup files
+*.backup*
+*.before-*
+*.splash-backup
+
+# Personal data exports
+savora-data-*.json
+
+# Temporary fix scripts
+/add_notifications.py
+/connect_notifications.py
+/fix_online_recipes.py
+/fix_recipes.py
+
+# ZIP files
+*.zip
+
+# Allow environment variable template
+!.env.example

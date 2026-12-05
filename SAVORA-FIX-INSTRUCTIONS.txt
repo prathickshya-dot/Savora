@@ -1,0 +1,10 @@
+SAVORA COMPLETE RECEIPT UPDATE
+1. Stop npm run dev in existing Savora project.
+2. Back up project. Download Savora-Receipt-Update.zip.
+3. In existing Savora folder: unzip -o ~/Downloads/Savora-Receipt-Update.zip
+4. npm run dev
+5. Sign in, open Budget > Receipt History, undo ONLY incorrect previous imports.
+6. Scan a new paid receipt: tick Gemini consent before upload. Gemini button is immediately below upload, including when OCR finds no products. Review uncertain items and confirm.
+No new credentials, packages or migration.
+Tests: node tests/receipt-regression.cjs; npm run lint; npm run build.
+Parser tests are transcribed receipts, not live Gemini or Supabase tests.
